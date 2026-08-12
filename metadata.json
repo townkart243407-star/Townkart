@@ -1,0 +1,6 @@
+{
+  "name": "TownKart",
+  "description": "TownKart - Complete Quick-Commerce Grocery & Essentials Delivery Platform in minutes",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
